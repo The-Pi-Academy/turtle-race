@@ -1,4 +1,4 @@
-# Lesson 10: Complete Turtle Race
+# Lesson 11: Complete Turtle Race
 # Putting it all together - a full turtle racing game!
 
 import turtle

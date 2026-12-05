@@ -1,4 +1,4 @@
-# Lesson 9: Drawing a Race Track
+# Lesson 10: Drawing a Race Track
 # Learn how to create a race track with finish lines
 
 import turtle

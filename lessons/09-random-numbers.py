@@ -1,4 +1,4 @@
-# Lesson 8: Random Numbers
+# Lesson 9: Random Numbers
 # Learn how to use random numbers to create unpredictable movement
 
 import turtle
